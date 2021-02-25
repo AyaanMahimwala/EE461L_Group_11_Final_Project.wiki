@@ -15,7 +15,7 @@ MongoDB:
 This is a database management tool that will be used to organize user information in the backend of the project. This information will include things such as login and billing information, project and resource details, user preferences and settings, as well as other information. MongoDB allows for changes to existing data structure to be made seamlessly, making adding features and improving the website simple.
 
 ### Project Sketches
-Todo: Grab from google doc
+![Component Diagram](https://github.com/AyaanMahimwala/EE461L_Group_11_Final_Project/blob/main/wiki-assets/component-diagram.png)
+![User Login Flow](https://github.com/AyaanMahimwala/EE461L_Group_11_Final_Project/blob/main/wiki-assets/user-login-flow.png)
+![Database Structure](https://github.com/AyaanMahimwala/EE461L_Group_11_Final_Project/blob/main/wiki-assets/database-structure.png)
 
-### Feature Summaries
-Todo: Reference user summaries
